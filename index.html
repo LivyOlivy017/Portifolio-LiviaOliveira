@@ -1,0 +1,235 @@
+<!--
+  Portfolio de Livia — Desenvolvedora Full-Stack Júnior
+  © Livia. Todos os direitos reservados.
+  Este código é de autoria própria — cópia integral do design/layout sem permissão não é autorizada.
+-->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Livia — Desenvolvedora Full-Stack</title>
+<meta name="description" content="Portfólio de Livia, desenvolvedora full-stack júnior. React, React Native, Node.js e PostgreSQL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- cursor glow -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <a href="#topo" class="nav-logo">Livy<span class="dot">.</span>dev</a>
+  <ul class="nav-links">
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#projetos">Projetos</a></li>
+    <li><a href="#stack">Stack</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
+  <a href="#contato" class="nav-cta">Vamos conversar</a>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="topo">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-content">
+    <p class="eyebrow">Desenvolvedora Full-Stack Júnior</p>
+    <h1 class="hero-title">
+      Eu transformo<br>
+      <span class="hero-title-accent">ideias em código</span><br>
+      que funciona.
+    </h1>
+    <p class="hero-sub">
+      Construo aplicações web e mobile completas — do banco de dados à interface —
+      com atenção em cada detalhe da experiência.
+    </p>
+    <div class="hero-actions">
+      <a href="#projetos" class="btn btn-primary">Ver projetos</a>
+      <a href="#contato" class="btn btn-ghost">Falar comigo</a>
+    </div>
+  </div>
+
+  <div class="hero-code" aria-hidden="true">
+    <div class="code-window">
+      <div class="code-dots"><span></span><span></span><span></span></div>
+      <pre><code><span class="c-kw">const</span> <span class="c-var">dev</span> = {
+  <span class="c-key">nome</span>: <span class="c-str">'Livia'</span>,
+  <span class="c-key">stack</span>: [<span class="c-str">'React'</span>, <span class="c-str">'Node'</span>, <span class="c-str">'PostgreSQL'</span>],
+  <span class="c-key">aprendendo</span>: <span class="c-bool">true</span>,
+  <span class="c-key">paixão</span>: <span class="c-str">'construir'</span><span id="typeCursor">|</span>
+}</code></pre>
+    </div>
+  </div>
+
+  <div class="scroll-hint" aria-hidden="true">
+    <span>role para explorar</span>
+    <div class="scroll-line"></div>
+  </div>
+</header>
+
+<!-- SOBRE -->
+<section class="about" id="sobre">
+  <div class="about-inner">
+    <span class="section-eyebrow">Sobre</span>
+    <p class="about-text">
+      Estou em formação técnica integrada em Desenvolvimento de Sistemas pelo
+      <strong>SESI/SENAI</strong>, construindo projetos reais para aprender de verdade —
+      não só a sintaxe, mas como pensar em arquitetura, banco de dados e experiência de uso.
+      Gosto de pegar uma ideia solta e levá-la até o fim: do esquema do banco até o último
+      detalhe visual da interface.
+    </p>
+    <div class="about-stats">
+      <div class="stat">
+        <span class="stat-num">5+</span>
+        <span class="stat-label">projetos full-stack construídos do zero</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">2</span>
+        <span class="stat-label">plataformas — web e mobile</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">100%</span>
+        <span class="stat-label">projetos com banco de dados relacional</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJETOS -->
+<section class="projects" id="projetos">
+  <span class="section-eyebrow section-eyebrow-center">Projetos</span>
+  <h2 class="section-title">Feitos do banco de dados à tela.</h2>
+
+  <!-- Projeto 1 -->
+  <article class="project project-quiz">
+    <div class="project-visual">
+      <div class="mock-phone">
+        <div class="mock-screen mock-quiz">
+          <div class="mock-quiz-card">
+            <span class="mock-quiz-q">Pergunta 3 de 7</span>
+            <div class="mock-quiz-bar"><div class="mock-quiz-fill"></div></div>
+            <div class="mock-quiz-opt"></div>
+            <div class="mock-quiz-opt"></div>
+            <div class="mock-quiz-opt mock-quiz-opt-active"></div>
+            <div class="mock-quiz-opt"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="project-info">
+      <span class="project-tag">Web · Presente personalizado</span>
+      <h3 class="project-title">O Quiz da Livinha</h3>
+      <p class="project-desc">
+        Um quiz interativo personalizado, criado como presente, com 7 perguntas de
+        múltipla escolha, validação de respostas no servidor e um esquema de banco
+        de dados normalizado em cinco tabelas para guardar cada tentativa.
+      </p>
+      <ul class="project-stack">
+        <li>React + Vite</li>
+        <li>Node.js / Express</li>
+        <li>PostgreSQL</li>
+      </ul>
+    </div>
+  </article>
+
+  <!-- Projeto 2 -->
+  <article class="project project-cicatrizes">
+    <div class="project-info">
+      <span class="project-tag">Mobile · React Native</span>
+      <h3 class="project-title">Cicatrizes Digitais</h3>
+      <p class="project-desc">
+        Aplicativo mobile para compartilhar histórias, com CRUD completo e uma
+        estética dark neon construída para rodar no Expo Go. Um projeto que mistura
+        código e narrativa pessoal.
+      </p>
+      <ul class="project-stack">
+        <li>React Native</li>
+        <li>Expo</li>
+        <li>CRUD completo</li>
+      </ul>
+    </div>
+    <div class="project-visual">
+      <div class="mock-phone mock-phone-neon">
+        <div class="mock-screen mock-neon">
+          <div class="mock-neon-glow"></div>
+          <div class="mock-neon-card"></div>
+          <div class="mock-neon-card mock-neon-card-2"></div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Projeto 3 -->
+  <article class="project project-fit">
+    <div class="project-visual">
+      <div class="mock-browser">
+        <div class="mock-browser-bar">
+          <span></span><span></span><span></span>
+        </div>
+        <div class="mock-browser-body">
+          <div class="mock-chart">
+            <div class="mock-bar" style="--h:40%"></div>
+            <div class="mock-bar" style="--h:65%"></div>
+            <div class="mock-bar" style="--h:50%"></div>
+            <div class="mock-bar" style="--h:85%"></div>
+            <div class="mock-bar" style="--h:60%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="project-info">
+      <span class="project-tag">Web · Fitness tracker</span>
+      <h3 class="project-title">Acompanhamento de Treinos</h3>
+      <p class="project-desc">
+        Aplicação para registrar treinos e séries, com persistência em PostgreSQL
+        e integração completa entre front e back — incluindo acesso via rede local
+        entre diferentes máquinas.
+      </p>
+      <ul class="project-stack">
+        <li>React</li>
+        <li>PostgreSQL</li>
+        <li>API REST</li>
+      </ul>
+    </div>
+  </article>
+</section>
+
+<!-- STACK -->
+<section class="stack" id="stack">
+  <span class="section-eyebrow section-eyebrow-center">Stack</span>
+  <h2 class="section-title">As ferramentas do dia a dia.</h2>
+  <div class="stack-grid">
+    <div class="stack-item"><span class="stack-name">React.js</span></div>
+    <div class="stack-item"><span class="stack-name">React Native</span></div>
+    <div class="stack-item"><span class="stack-name">Node.js</span></div>
+    <div class="stack-item"><span class="stack-name">Express</span></div>
+    <div class="stack-item"><span class="stack-name">PostgreSQL</span></div>
+    <div class="stack-item"><span class="stack-name">Tailwind CSS</span></div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="contact" id="contato">
+  <div class="contact-inner">
+    <h2 class="contact-title">Vamos construir<br>algo juntos?</h2>
+    <p class="contact-sub">Estou aberta a oportunidades, estágios e projetos em parceria.</p>
+    <div class="contact-links">
+      <a href="mailto:liviaoliv.assis@gmail.com" class="contact-link">liviaoliv.assis@gmail.com</a>
+      <div class="contact-social">
+        <a href="https://github.com/LivyOlivy017" class="social-link">GitHub</a>
+        <a href="https://www.linkedin.com/in/liviaoliveira-assis/" class="social-link">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>© <span id="year"></span> Livia. Todos os direitos reservados.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
